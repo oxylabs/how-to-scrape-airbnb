@@ -1,6 +1,6 @@
 # How to Scrape Airbnb Listing Data With Python
 
-[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-airbnb/blob/main/12-how-to-scrape-airbnb.png)](https://oxylabs.io/pages/gitoxy?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=how-to-scrape-airbnb-github&transaction_id=102f49063ab94276ae8f116d224b67)
+[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-airbnb/blob/main/12-how-to-scrape-airbnb.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -10,9 +10,9 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-See this in-depth article to learn how to easily scrape Airbnb listings with Python while using Oxylabs’ [Airbnb Scraper API](https://oxylabs.io/products/scraper-api/web/airbnb) to bypass blocks and interruptions. 
+See this in-depth article to learn how to easily scrape Airbnb listings with Python while using Oxylabs’ [Airbnb Scraper API](https://oxylabs.io/products/scraper-api/web/airbnb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) to bypass blocks and interruptions. 
 
-You can find more information on this topic in our [blog post](https://oxylabs.io/blog/how-to-scrape-airbnb).
+You can find more information on this topic in our [blog post](https://oxylabs.io/blog/how-to-scrape-airbnb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877).
 
 - [1. Install prerequisites](#1-install-prerequisites)
 - [2. Get a free API trial and test your connection](#2-get-a-free-api-trial-and-test-your-connection)
@@ -46,9 +46,9 @@ The [asyncio](https://docs.python.org/3/library/asyncio.html) and [aiohttp](http
 
 ## 2. Get a free API trial and test your connection
 
-Head to the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/?_gl=1*1u40pf6*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) and claim your **7-day free trial** for [Web Scraper API](https://oxylabs.io/products/scraper-api/web) which includes Airbnb Scraper API. See the steps here on how to get your free trial when logged in to the dashboard.
+Head to the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/?_gl=1*1u40pf6*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) and claim your **7-day free trial** for [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) which includes Airbnb Scraper API. See the steps here on how to get your free trial when logged in to the dashboard.
 
-Web Scraper API comes with a [worldwide proxy pool](https://developers.oxylabs.io/api-targets), [Custom Browser Instructions](https://oxylabs.io/features/custom-browser-instructions), a [Custom Parser](https://oxylabs.io/features/custom-parser), [batch queries](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull), and other smart features for block-free web scraping. As a result, you won’t need any additional Python libraries like Beautiful Soup, Selenium, or Puppeteer since dynamic page rendering, human-like requests, and data parsing will be done via Web Scraper API.
+Web Scraper API comes with a [worldwide proxy pool](https://developers.oxylabs.io/api-targets), [Custom Browser Instructions](https://oxylabs.io/features/custom-browser-instructions?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), a [Custom Parser](https://oxylabs.io/features/custom-parser?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), [batch queries](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull), and other smart features for block-free web scraping. As a result, you won’t need any additional Python libraries like Beautiful Soup, Selenium, or Puppeteer since dynamic page rendering, human-like requests, and data parsing will be done via Web Scraper API.
 
 ### Send a test request
 
@@ -285,7 +285,7 @@ async def submit_job(payload):
 ```
 
 > [!IMPORTANT]
-> Make sure not to exceed the free trial’s _rate limit_. Use up to `10` URLs; otherwise, the API will return the “Too many requests” [response code](https://developers.oxylabs.io/products/web-scraper-api/response-codes). The try-except block will print this error in your terminal. If you want to bypass this rate limit, head to the [pricing page](https://oxylabs.io/products/scraper-api/web/pricing) and pick a plan that suits you.
+> Make sure not to exceed the free trial’s _rate limit_. Use up to `10` URLs; otherwise, the API will return the “Too many requests” [response code](https://developers.oxylabs.io/products/web-scraper-api/response-codes). The try-except block will print this error in your terminal. If you want to bypass this rate limit, head to the [pricing page](https://oxylabs.io/products/scraper-api/web/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) and pick a plan that suits you.
 
 ### Check job status
 
@@ -589,4 +589,4 @@ payload = {
     }
 }
 ```
-Evidently, Oxylabs’ solution makes the data scraping process significantly straightforward and scalable. In case you want to build a truly custom Airbnb scraper without Oxylabs’ API, you may want to use a headless browser like [Puppeteer to bypass anti-scraping systems](https://oxylabs.io/blog/puppeteer-tutorial) and consider implementing [proxy servers](https://oxylabs.io/proxy-server).
+Evidently, Oxylabs’ solution makes the data scraping process significantly straightforward and scalable. In case you want to build a truly custom Airbnb scraper without Oxylabs’ API, you may want to use a headless browser like [Puppeteer to bypass anti-scraping systems](https://oxylabs.io/blog/puppeteer-tutorial?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) and consider implementing [proxy servers](https://oxylabs.io/proxy-server?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877).

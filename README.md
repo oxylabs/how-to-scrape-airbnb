@@ -4,7 +4,7 @@
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-  <a href="https://developers.oxylabs.io/products/web-api"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+  <a href="https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%93%8A_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
   <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -48,7 +48,7 @@ The [asyncio](https://docs.python.org/3/library/asyncio.html) and [aiohttp](http
 
 Head to the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/?_gl=1*1u40pf6*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) and claim your **7-day free trial** for [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) which includes Airbnb Scraper API. See the steps here on how to get your free trial when logged in to the dashboard.
 
-Web Scraper API comes with a [worldwide proxy pool](https://developers.oxylabs.io/api-targets), [Custom Browser Instructions](https://oxylabs.io/features/custom-browser-instructions?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), a [Custom Parser](https://oxylabs.io/features/custom-parser?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), [batch queries](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull), and other smart features for block-free web scraping. As a result, you won’t need any additional Python libraries like Beautiful Soup, Selenium, or Puppeteer since dynamic page rendering, human-like requests, and data parsing will be done via Web Scraper API.
+Web Scraper API comes with a [worldwide proxy pool](https://developers.oxylabs.io/api-targets?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), [Custom Browser Instructions](https://oxylabs.io/features/custom-browser-instructions?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), a [Custom Parser](https://oxylabs.io/features/custom-parser?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), [batch queries](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), and other smart features for block-free web scraping. As a result, you won’t need any additional Python libraries like Beautiful Soup, Selenium, or Puppeteer since dynamic page rendering, human-like requests, and data parsing will be done via Web Scraper API.
 
 ### Send a test request
 
@@ -109,7 +109,7 @@ payload = {
     "parsing_instructions": {}
 }
 ```
-Note that the `url` parameter is set to `None` since the Python scraper you’ll build will assign the target URLs dynamically. Moreover, if you want to make sure that elements load before the scraper initiates, you can use [browser instructions](https://developers.oxylabs.io/products/web-scraper-api/features/js-rendering-and-browser-control#browser-instructions) to `wait_for_element`:
+Note that the `url` parameter is set to `None` since the Python scraper you’ll build will assign the target URLs dynamically. Moreover, if you want to make sure that elements load before the scraper initiates, you can use [browser instructions](https://developers.oxylabs.io/products/web-scraper-api/features/js-rendering-and-browser-control?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877#browser-instructions) to `wait_for_element`:
 
 ```python
     "browser_instructions": [
@@ -124,7 +124,7 @@ Note that the `url` parameter is set to `None` since the Python scraper you’ll
     ],
 ```
 
-See the [documentation](https://developers.oxylabs.io/products/web-scraper-api) to learn more about the available Web Scraper API parameters and their purpose.
+See the [documentation](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) to learn more about the available Web Scraper API parameters and their purpose.
 
 ## 6. Create parsing instructions
 
@@ -269,7 +269,7 @@ If you want to scrape more data points from Airbnb listing pages, you can find a
 
 ### Submit a job
 
-Oxylabs’ APIs support [batch processing](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull) of `query` or `url` parameter values. Therefore, you can send a single request to process up to 1000 Airbnb URLs with the same scraping and parsing instructions. So, let’s define an asynchronous coroutine which will return job IDs for each submitted Airbnb URL:
+Oxylabs’ APIs support [batch processing](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) of `query` or `url` parameter values. Therefore, you can send a single request to process up to 1000 Airbnb URLs with the same scraping and parsing instructions. So, let’s define an asynchronous coroutine which will return job IDs for each submitted Airbnb URL:
 
 ```python
 async def submit_job(payload):
@@ -285,7 +285,7 @@ async def submit_job(payload):
 ```
 
 > [!IMPORTANT]
-> Make sure not to exceed the free trial’s _rate limit_. Use up to `10` URLs; otherwise, the API will return the “Too many requests” [response code](https://developers.oxylabs.io/products/web-scraper-api/response-codes). The try-except block will print this error in your terminal. If you want to bypass this rate limit, head to the [pricing page](https://oxylabs.io/products/scraper-api/web/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) and pick a plan that suits you.
+> Make sure not to exceed the free trial’s _rate limit_. Use up to `10` URLs; otherwise, the API will return the “Too many requests” [response code](https://developers.oxylabs.io/products/web-scraper-api/response-codes?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877). The try-except block will print this error in your terminal. If you want to bypass this rate limit, head to the [pricing page](https://oxylabs.io/products/scraper-api/web/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) and pick a plan that suits you.
 
 ### Check job status
 

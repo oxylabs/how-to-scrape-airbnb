@@ -15,7 +15,7 @@ See this in-depth article to learn how to easily scrape Airbnb listings with Pyt
 You can find more information on this topic in our [blog post](https://oxylabs.io/blog/how-to-scrape-airbnb?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877).
 
 - [1. Install prerequisites](#1-install-prerequisites)
-- [2. Get a free API trial and test your connection](#2-get-a-free-api-trial-and-test-your-connection)
+- [2. Get API access and test your connection](#2-get-api-access-and-test-your-connection)
   * [Send a test request](#send-a-test-request)
 - [3. Import the libraries](#3-import-the-libraries)
 - [4. Store API credentials and Airbnb listing URLs](#4-store-api-credentials-and-airbnb-listing-urls)
@@ -44,9 +44,9 @@ pip install asyncio, aiohttp, requests
 
 The [asyncio](https://docs.python.org/3/library/asyncio.html) and [aiohttp](https://docs.aiohttp.org/en/stable/) modules will be used to make asynchronous requests and thus speed up the scraping process. Additionally, the [requests](https://requests.readthedocs.io/en/latest/) library will be used to send a simple test request.
 
-## 2. Get a free API trial and test your connection
+## 2. Get API access and test your connection
 
-Head to the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/?_gl=1*1u40pf6*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) and claim your **7-day free trial** for [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) which includes Airbnb Scraper API. See the steps here on how to get your free trial when logged in to the dashboard.
+Head to the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/?_gl=1*1u40pf6*_gcl_au*MTQ0Mzk1NzUwNy4xNzA4OTM5Mzk5LjcxNjg3MzQ0My4xNzA5NzM2ODIxLjE3MDk3MzY4MjE.) to get access to [Web Scraper API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) which includes Airbnb Scraper API. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 Web Scraper API comes with a [worldwide proxy pool](https://developers.oxylabs.io/api-targets?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), [Custom Browser Instructions](https://oxylabs.io/features/custom-browser-instructions?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), a [Custom Parser](https://oxylabs.io/features/custom-parser?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), [batch queries](https://developers.oxylabs.io/products/web-scraper-api/integration-methods/push-pull?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877), and other smart features for block-free web scraping. As a result, you won’t need any additional Python libraries like Beautiful Soup, Selenium, or Puppeteer since dynamic page rendering, human-like requests, and data parsing will be done via Web Scraper API.
 
@@ -285,7 +285,7 @@ async def submit_job(payload):
 ```
 
 > [!IMPORTANT]
-> Make sure not to exceed the free trial’s _rate limit_. Use up to `10` URLs; otherwise, the API will return the “Too many requests” [response code](https://developers.oxylabs.io/products/web-scraper-api/response-codes?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877). The try-except block will print this error in your terminal. If you want to bypass this rate limit, head to the [pricing page](https://oxylabs.io/products/scraper-api/web/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) and pick a plan that suits you.
+> Make sure not to exceed your plan’s _rate limit_. Use up to `10` URLs; otherwise, the API will return the “Too many requests” [response code](https://developers.oxylabs.io/products/web-scraper-api/response-codes?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877). The try-except block will print this error in your terminal. If you want to bypass this rate limit, head to the [pricing page](https://oxylabs.io/products/scraper-api/web/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-airbnb&groupid=877) and pick a plan that suits you.
 
 ### Check job status
 
@@ -532,7 +532,7 @@ async def scrape_search():
 if __name__ == "__main__":
     asyncio.run(scrape_search())
 ```
-As mentioned earlier, if you’re using the free API trial, make sure to provide up to 10 URLs so you don’t exceed the free trial’s rate limit.
+As mentioned earlier, make sure to provide up to 10 URLs so you don’t exceed your plan’s rate limit.
 
 ### 2. Combine Airbnb listing and URL scrapers
 
